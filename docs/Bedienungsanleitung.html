@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>SkillWerk Nord – Bedienungsanleitung und Hinweise zur Nutzung</title>
+<style>
+  @page { size: A4; margin: 18mm 18mm 20mm 20mm; }
+  body { font-family: Arial, Helvetica, sans-serif; font-size: 10.5pt; line-height: 1.5; color: #1F272E; margin: 0; }
+  .kopf { display: flex; align-items: center; gap: 12px; border-bottom: 3px solid #C8102E; padding-bottom: 10px; margin-bottom: 18px; }
+  .kopf img { width: 44px; height: 44px; }
+  .kopf h1 { margin: 0; font-size: 20pt; color: #2F3A43; }
+  .kopf p { margin: 0; color: #5B6670; font-size: 10pt; }
+  h2 { font-size: 13pt; color: #fff; background: #2F3A43; padding: 4px 8px; margin: 22px 0 10px; break-after: avoid; }
+  h3 { font-size: 11pt; color: #2F3A43; border-bottom: 1.5px solid #C8102E; display: inline-block; margin: 14px 0 6px; break-after: avoid; }
+  p { margin: 0 0 8px; }
+  ul, ol { margin: 4px 0 10px; padding-left: 20px; }
+  li { margin-bottom: 3px; }
+  table { border-collapse: collapse; width: 100%; margin: 6px 0 12px; font-size: 9.5pt; break-inside: avoid; }
+  th, td { border: 1px solid #C9D0D6; padding: 5px 7px; text-align: left; vertical-align: top; }
+  th { background: #EEF1F3; }
+  .box { border-left: 4px solid #C8102E; background: #FFF5F6; padding: 8px 12px; margin: 10px 0; break-inside: avoid; }
+  .info { border-left: 4px solid #2F3A43; background: #EEF3F7; padding: 8px 12px; margin: 10px 0; break-inside: avoid; }
+  .klein { font-size: 9pt; color: #5B6670; }
+  code { font-family: Menlo, Consolas, monospace; font-size: 9pt; background: #F4F6F7; padding: 0 3px; }
+  .neu { break-before: page; }
+</style>
+</head>
+<body>
+
+<div class="kopf">
+  <img src="../assets/logo.svg" alt="">
+  <div>
+    <h1>SkillWerk Nord</h1>
+    <p>Bedienungsanleitung und Hinweise zur Nutzung · Version 1.0 · Stand Dezember 2026</p>
+  </div>
+</div>
+
+<p><strong>SkillWerk Nord</strong> ist ein Planungswerkzeug für Bildungseinrichtungen und Bildungsträger. Es hilft dabei,
+Weiterbildungen zu entwickeln, die <strong>Future Skills</strong> fördern – also Zukunftskompetenzen wie digitale
+Grundkompetenzen, Datenkompetenz, Zusammenarbeit oder Veränderungskompetenz –, sie mit dem <strong>Arbeitsmarkt in
+Nordthüringen</strong> abzugleichen, die <strong>Förderung nach SGB III</strong> zu prüfen und daraus ein
+<strong>Antragspaket für die AZAV-Zulassung</strong> zu erstellen.</p>
+
+<div class="info"><strong>Kurz gesagt:</strong> Installieren oder Link öffnen → Weiterbildung im Designer entwerfen →
+im AZAV-Assistenten Schritt für Schritt vervollständigen → Förderung prüfen → Antrag als Word-Datei herunterladen.
+Alle Eingaben bleiben auf Ihrem Gerät.</div>
+
+<h2>1. Starten</h2>
+
+<h3>Auf dem Mac</h3>
+<ol>
+  <li>Die ZIP-Datei <code>SkillWerk-Nord.zip</code> per Doppelklick entpacken und den Ordner <em>SkillWerk Nord</em>
+      an einen festen Platz legen (z. B. in „Dokumente“).</li>
+  <li>Im Ordner auf <strong>SkillWerk Nord</strong> (rotes Logo) doppelklicken.</li>
+  <li>Beim ersten Start meldet macOS, dass die App nicht überprüft werden kann. Dann:
+      <em>Systemeinstellungen → Datenschutz &amp; Sicherheit</em> → ganz unten bei „SkillWerk Nord“ auf
+      <strong>„Dennoch öffnen“</strong> klicken und bestätigen. Das ist nur einmal nötig.</li>
+  <li>Falls macOS anbietet, „Befehlszeilenentwicklerwerkzeuge“ zu installieren: zustimmen und danach die App erneut starten.</li>
+  <li>Für den Schnellstart die App ins Dock ziehen.</li>
+</ol>
+
+<h3>Unter Windows</h3>
+<ol>
+  <li>Einmalig <strong>Python 3</strong> von <em>python.org/downloads</em> installieren und dabei
+      <strong>„Add python.exe to PATH“</strong> anhaken.</li>
+  <li>ZIP-Datei entpacken (Rechtsklick → „Alle extrahieren“).</li>
+  <li>Doppelklick auf <strong>„SkillWerk Nord starten (Windows).bat“</strong>. Ein kleines Serverfenster startet
+      minimiert, der Browser öffnet SkillWerk Nord. Zum Beenden das Serverfenster schließen.</li>
+</ol>
+
+<div class="box"><strong>Hinweis für Schulnetze:</strong> Auf verwalteten Dienstgeräten ist das Ausführen von Programmen
+oder die Installation von Python oft gesperrt. Bitte in diesem Fall die IT bzw. den Schulträger einbinden – oder die
+Webversion nutzen, sofern ein Link bereitgestellt wird (keine Installation nötig).</div>
+
+<h2>2. Die Bereiche im Überblick</h2>
+<table>
+  <tr><th style="width:28%">Bereich</th><th>Wofür</th></tr>
+  <tr><td>Übersicht</td><td>Kennzahlen Ihrer Maßnahmen und welche regional gefragten Future Skills noch nicht abgedeckt sind („Lücke“).</td></tr>
+  <tr><td>Weiterbildung entwerfen</td><td>Assistent in 4 Schritten: Grunddaten und Zielgruppe → Future Skills → Module und Lernziele → Prüfen und Speichern.</td></tr>
+  <tr><td>Meine Maßnahmen</td><td>Alle gespeicherten Maßnahmen bearbeiten, löschen, an den AZAV-Assistenten übergeben, Daten sichern und laden.</td></tr>
+  <tr><td>AZAV-Assistent</td><td>Führt in 12 Schritten zur zulassungsfähigen Maßnahme – mit Erklärung je Schritt, Bezug zu den Prüfkriterien 2.1–2.12 der Fachkundigen Stelle, Kalkulation und Selbstprüfung.</td></tr>
+  <tr><td>Future Skills</td><td>Die 21 Zukunftskompetenzen nach dem Framework des Stifterverbands, mit regionaler Relevanz.</td></tr>
+  <tr><td>Arbeitsmarkt Nordthüringen</td><td>Arbeitslosenquoten der vier Landkreise, Engpassberufe, Passungswert Ihrer Maßnahme und ein Textbaustein zur regionalen Bedarfsbegründung.</td></tr>
+  <tr><td>Förder-Check</td><td>Zuschussrechner nach § 82 SGB III (Beschäftigte), Hinweise zu § 81 (Bildungsgutschein) und Vergleich mit den Bundes-Durchschnittskostensätzen für § 45.</td></tr>
+  <tr><td>Hinweise &amp; Rechtliches</td><td>Haftung, Datenschutz, Quellen und Impressum.</td></tr>
+</table>
+
+<h2>3. Typischer Ablauf</h2>
+<ol>
+  <li><strong>Ausprobieren:</strong> Im <em>AZAV-Assistenten</em> auf „Anonymisierte Beispielmaßnahme laden“ klicken.
+      Die frei erfundene Maßnahme „NordStart Digital“ zeigt einen vollständig ausgefüllten Antrag.</li>
+  <li><strong>Eigene Weiterbildung entwerfen:</strong> Unter <em>Weiterbildung entwerfen</em> Titel, Zielgruppe
+      (Arbeitsuchende oder Beschäftigte in KMU), Berufsfeld und Format wählen. Danach Future Skills auswählen –
+      „Empfehlungen übernehmen“ schlägt die regional passenden vor. Anschließend Module mit Stunden und Lernzielen
+      anlegen („Module aus Skills vorschlagen“ erstellt Entwürfe).</li>
+  <li><strong>Zum AZAV-Antrag ausbauen:</strong> Unter <em>Meine Maßnahmen</em> bei der Maßnahme auf „AZAV“ klicken.
+      Der Assistent führt durch Rechtsgrundlage, Träger und Standorte, Arbeitsmarktbezug, Zielgruppe, Ziele und
+      Indikatoren, Module, Methodik, Personal, Teilnahmevertrag, Kalkulation und Zertifikat. „Vorschläge in leere
+      Felder übernehmen“ füllt Textbausteine vor. Unten zeigt eine Zeile laufend Stunden, Kostensatz und erfüllte Kriterien.</li>
+  <li><strong>Förderung prüfen:</strong> Im <em>Förder-Check</em> die Maßnahme auswählen. Für Beschäftigte berechnet
+      der Rechner die Zuschüsse nach Betriebsgröße; für § 45-Maßnahmen wird jede Zeile der Maßnahmenliste mit dem
+      Bundes-Durchschnittskostensatz verglichen.</li>
+  <li><strong>Antrag erzeugen:</strong> Im AZAV-Assistenten auf „Antrag ansehen“ und dann
+      <strong>„Als Word-Datei (.docx) herunterladen“</strong>. Die Datei enthält Konzept (Kapitel 0–10),
+      Maßnahmenliste, Kalkulation, Zertifikatsmuster und Prüfliste und kann in Word weiterbearbeitet werden.</li>
+</ol>
+
+<h2>4. Daten sichern</h2>
+<ul>
+  <li>Alle Eingaben werden <strong>automatisch im Browser</strong> gespeichert – nicht auf einem Server.</li>
+  <li>Jeder Browser speichert getrennt. Wer Safari und Chrome nutzt, sieht dort jeweils andere Daten.</li>
+  <li>Unter <em>Meine Maßnahmen</em> regelmäßig <strong>„Daten sichern (.json)“</strong> nutzen. Mit
+      „Sicherung laden“ lassen sich Daten wiederherstellen oder auf ein anderes Gerät übertragen.</li>
+  <li>Wird der Browserverlauf einschließlich „Website-Daten“ gelöscht, gehen nicht gesicherte Eingaben verloren.</li>
+</ul>
+
+<h2>5. Wichtige Hinweise zur Nutzung</h2>
+<ul>
+  <li><strong>Planungshilfe, keine Beratung:</strong> SkillWerk Nord ersetzt keine Förder-, Rechts- oder
+      Zertifizierungsberatung. Über Förderung entscheiden Agentur für Arbeit bzw. Jobcenter im Einzelfall, über die
+      Zulassung ausschließlich die Fachkundige Stelle. Die Selbstprüfung im Assistenten ist keine Zulassung.</li>
+  <li><strong>Inhalte prüfen:</strong> Automatisch erzeugte Texte (Lernziele, Bedarfsbegründung, Vorschläge) sind
+      Entwürfe und müssen fachlich überarbeitet werden. Die Kalkulation enthält Beispielwerte, die durch die eigenen
+      Kosten zu ersetzen sind.</li>
+  <li><strong>Aktualität:</strong> Arbeitsmarktzahlen Stand November 2026, Fördersätze und Kostensätze geprüft im
+      Dezember 2026. Vor einer Antragstellung mit den aktuellen Veröffentlichungen der Bundesagentur für Arbeit abgleichen.</li>
+  <li><strong>Keine personenbezogenen Daten:</strong> Bitte keine Namen oder sonstigen Daten von Schülerinnen und
+      Schülern, Teilnehmenden oder Beschäftigten eingeben. Das Werkzeug plant Maßnahmen, nicht Personen.</li>
+  <li><strong>Unabhängigkeit:</strong> SkillWerk Nord ist kein Angebot der Bundesagentur für Arbeit und steht in keiner
+      Verbindung zu ihr. Farbgebung und Logo sind eigenständig.</li>
+  <li><strong>KI-Hinweis:</strong> Teile der Software und der Texte wurden mit Unterstützung eines KI-Systems erstellt
+      und geprüft.</li>
+</ul>
+
+<h2>6. Nutzungsrechte</h2>
+<p>Die Software wird unentgeltlich für die <strong>interne Nutzung in Ihrer Einrichtung</strong> überlassen. Eine
+Weitergabe an Dritte oder eine öffentliche Bereitstellung bedarf der Zustimmung des Herausgebers. Mit SkillWerk Nord
+erstellte Unterlagen dürfen frei verwendet werden. Einzelheiten regeln die beiliegenden
+<strong>Nutzungsbedingungen</strong> (<code>NUTZUNGSBEDINGUNGEN.md</code>), insbesondere zu Haftung und Datenschutz.</p>
+
+<h2>7. Hilfe bei Problemen</h2>
+<table>
+  <tr><th style="width:38%">Problem</th><th>Lösung</th></tr>
+  <tr><td>Mac: „App kann nicht geöffnet werden“</td><td>Systemeinstellungen → Datenschutz &amp; Sicherheit → „Dennoch öffnen“ (siehe Abschnitt 1).</td></tr>
+  <tr><td>Mac: Meldung „konnte nicht gestartet werden“</td><td>Die App muss im selben Ordner wie <code>serve.py</code> liegen. Ist Port 8080 belegt, den Mac neu starten.</td></tr>
+  <tr><td>Windows: „Python wurde nicht gefunden“</td><td>Python installieren und „Add python.exe to PATH“ anhaken, dann erneut starten.</td></tr>
+  <tr><td>Seite bleibt leer oder lädt nicht</td><td>Browser neu laden (Strg/⌘ + R). Aktuelle Version von Chrome, Edge, Firefox oder Safari verwenden.</td></tr>
+  <tr><td>Maßnahmen sind verschwunden</td><td>Wurde ein anderer Browser genutzt oder wurden Website-Daten gelöscht? Sicherung über „Sicherung laden“ einspielen.</td></tr>
+</table>
+
+<p class="klein">SkillWerk Nord · Herausgeber: Thomas Herwig · Version 1.0, Dezember 2026 · Kein Angebot der Bundesagentur für Arbeit.</p>
+</body>
+</html>

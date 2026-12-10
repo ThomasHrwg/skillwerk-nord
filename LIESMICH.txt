@@ -1,0 +1,59 @@
+SkillWerk Nord – Future-Skills-Weiterbildungsplaner
+====================================================
+
+Planungstool für Bildungsträger: Weiterbildungen mit Future Skills entwerfen,
+mit dem Arbeitsmarkt Nordthüringen abgleichen, Förderung prüfen (§§ 45, 81, 82 SGB III)
+und ein AZAV-Antragspaket (Word/PDF) erzeugen.
+
+Die Anwendung läuft komplett lokal auf Ihrem Rechner. Es werden keine Daten ins
+Internet übertragen. Ihre Eingaben werden im Browser gespeichert.
+
+
+DOKUMENTE
+---------
+• docs/SkillWerk-Nord_Bedienungsanleitung.pdf  – ausführliche Anleitung (auch als .docx)
+• docs/SkillWerk-Nord_Nutzungsbedingungen.pdf  – Nutzungsrechte, Haftung, Datenschutz
+• In der App: „Hinweise & Rechtliches“ (linke Leiste unten)
+
+
+START AUF DEM MAC
+-----------------
+1. Den Ordner „SkillWerk Nord“ an einen festen Platz legen (z. B. in „Dokumente“).
+2. Doppelklick auf „SkillWerk Nord“ (rotes Logo).
+   Beim ersten Start meldet macOS, dass die App aus dem Internet stammt und nicht
+   geprüft werden kann. Dann:
+   Systemeinstellungen → Datenschutz & Sicherheit → ganz unten bei „SkillWerk Nord“
+   auf „Dennoch öffnen“ klicken und bestätigen. Das ist nur einmal nötig.
+3. Für den Schnellstart die App ins Dock ziehen.
+Falls macOS nach „Befehlszeilenentwicklerwerkzeuge“ fragt: auf „Installieren“
+klicken (stellt Python bereit) und danach die App erneut starten.
+
+
+START UNTER WINDOWS
+-------------------
+1. Einmalig Python 3 installieren: https://www.python.org/downloads/
+   (beim Installieren „Add python.exe to PATH“ anhaken).
+2. Doppelklick auf „SkillWerk Nord starten (Windows).bat“.
+   Ein kleines Serverfenster startet minimiert; der Browser öffnet sich.
+   Zum Beenden das Serverfenster schließen.
+
+
+START VON HAND (alle Systeme)
+-----------------------------
+Im Ordner ein Terminal öffnen und ausführen:   python3 serve.py
+Dann im Browser öffnen:                         http://localhost:8080
+
+
+WICHTIG
+-------
+• Daten sichern: Unter „Meine Maßnahmen“ → „Daten sichern (.json)“. Jeder Browser
+  speichert getrennt; mit „Sicherung laden“ lassen sich Daten übertragen.
+• Zum Ausprobieren: Im „AZAV-Assistent“ die anonymisierte Beispielmaßnahme laden.
+• Arbeitsmarktdaten (Stand November 2026) und Fördersätze (geprüft Dezember 2026)
+  regelmäßig aktualisieren – siehe README.md.
+• Bitte keine personenbezogenen Daten (z. B. von Schülerinnen und Schülern) eingeben.
+• Nutzung für interne Zwecke Ihrer Einrichtung; Weitergabe an Dritte nur mit Zustimmung
+  des Herausgebers (siehe Nutzungsbedingungen).
+• SkillWerk Nord ist ein unabhängiges Planungswerkzeug und kein Angebot der
+  Bundesagentur für Arbeit. Förderangaben ohne Gewähr; über Förderung und
+  Zulassung entscheiden Agentur/Jobcenter bzw. die Fachkundige Stelle.

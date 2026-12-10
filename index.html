@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SkillWerk Nord – Future-Skills-Weiterbildungsplaner</title>
+  <meta name="claude:search" content="Planungswerkzeug für Bildungsträger: Weiterbildungen mit Future Skills entwerfen, mit dem regionalen Arbeitsmarkt abgleichen, Förderung nach SGB III prüfen und ein AZAV-Antragspaket erzeugen. Seitenleiste mit Assistenten, Formularen, Kennzahlen und einem druckfertigen Antragsdokument in Rot und Anthrazit. Auch: Maßnahmeplaner, Kurskonzept-Generator, AZAV-Zulassungshilfe.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" sizes="180x180" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#C8102E" />
+  <meta name="apple-mobile-web-app-title" content="SkillWerk Nord" />
+  <meta name="application-name" content="SkillWerk Nord" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">
+      <img src="assets/logo.svg" alt="" width="36" height="36" />
+      <span class="brand-text">
+        <strong>SkillWerk Nord</strong>
+        <small>Future-Skills-Weiterbildungen für Nordthüringen</small>
+      </span>
+    </a>
+    <span class="topbar-note">Planungstool für AZAV-Träger</span>
+  </header>
+
+  <div class="layout">
+    <nav class="sidebar" aria-label="Hauptnavigation">
+      <a href="#/" data-route="/">Übersicht</a>
+      <a href="#/designer" data-route="/designer">Weiterbildung entwerfen</a>
+      <a href="#/massnahmen" data-route="/massnahmen">Meine Maßnahmen</a>
+      <a href="#/azav" data-route="/azav">AZAV-Assistent</a>
+      <a href="#/skills" data-route="/skills">Future Skills</a>
+      <a href="#/region" data-route="/region">Arbeitsmarkt Nordthüringen</a>
+      <a href="#/foerderung" data-route="/foerderung">Förder-Check</a>
+      <a href="#/rechtliches" data-route="/rechtliches" class="nav-sub">Hinweise &amp; Rechtliches</a>
+    </nav>
+    <main id="view" tabindex="-1"></main>
+  </div>
+
+  <footer class="footer">
+    <div id="speicher-status" class="speicher-status"></div>
+    SkillWerk Nord ist ein unabhängiges Planungswerkzeug und kein Angebot der Bundesagentur für Arbeit.
+    Förderhinweise ohne Gewähr – maßgeblich sind die aktuellen Regelungen nach SGB III und AZAV.
+    <a href="#/rechtliches">Hinweise, Datenschutz &amp; Impressum</a>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
